@@ -96,10 +96,11 @@ class JeevaAshokkumar:
 <div align="center">
 
 <a href="https://github.com/JeevaAshokkumar">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JeevaAshokkumar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JeevaAshokkumar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10&cache_seconds=1800"/>
 </a>
+&nbsp;
 <a href="https://github.com/JeevaAshokkumar">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeevaAshokkumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeevaAshokkumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10&cache_seconds=1800"/>
 </a>
 
 </div>
@@ -130,7 +131,7 @@ class JeevaAshokkumar:
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=JeevaAshokkumar&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/JeevaAshokkumar)
+<img src="https://github-profile-trophy.vercel.app/?username=JeevaAshokkumar&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=8&margin-h=8"/>
 
 </div>
 
