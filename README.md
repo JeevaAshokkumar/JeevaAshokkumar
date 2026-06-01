@@ -95,13 +95,20 @@ class JeevaAshokkumar:
 
 <div align="center">
 
-<a href="https://github.com/JeevaAshokkumar">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JeevaAshokkumar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10&cache_seconds=1800"/>
-</a>
-&nbsp;
-<a href="https://github.com/JeevaAshokkumar">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeevaAshokkumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10&cache_seconds=1800"/>
-</a>
+<!-- Stats cards will render once you have public repos. Meanwhile, activity summary: -->
+
+| 📁 Public Repos | ⭐ Focus Areas | 🌐 Profile |
+|:---:|:---:|:---:|
+| [![Repos](https://img.shields.io/badge/Repositories-View%20All-70a5fd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JeevaAshokkumar?tab=repositories) | [![Bio](https://img.shields.io/badge/Bioinformatics-Python%20%7C%20ML-bf91f3?style=for-the-badge&logo=python&logoColor=white)](https://github.com/JeevaAshokkumar) | [![LIMS](https://img.shields.io/badge/LIMS%20Dev-STARLIMS%20%7C%20SampleMgr-38bdae?style=for-the-badge&logo=data&logoColor=white)](https://github.com/JeevaAshokkumar) |
+
+</div>
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Primary%20Language-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bioinformatics](https://img.shields.io/badge/Domain-Bioinformatics%20%26%20LIMS-70a5fd?style=flat-square&logo=dna&logoColor=white)
+![Open Source](https://img.shields.io/badge/Contributions-Open%20Source-bf91f3?style=flat-square&logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Actively%20Building-38bdae?style=flat-square&logo=rocket&logoColor=white)
 
 </div>
 
@@ -111,7 +118,7 @@ class JeevaAshokkumar:
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=JeevaAshokkumar&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=JeevaAshokkumar&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://streak-stats.demolab.com?user=JeevaAshokkumar)
 
 </div>
 
@@ -127,11 +134,19 @@ class JeevaAshokkumar:
 
 ---
 
-## 🏆 Trophy Wall
+## 🏆 Achievements & Milestones
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=JeevaAshokkumar&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=8&margin-h=8"/>
+![Hackathon](https://img.shields.io/badge/🏆%20Hackathon-Cookr%20Finalist-FFD700?style=for-the-badge&logoColor=white)
+![Research](https://img.shields.io/badge/📄%20Research-Published%20(In%20Progress)-70a5fd?style=for-the-badge&logoColor=white)
+![Rank](https://img.shields.io/badge/🥇%20HSC%20Rank-89.83%25-38bdae?style=for-the-badge&logoColor=white)
+![SSLC](https://img.shields.io/badge/🥇%20SSLC%20Rank-91.20%25-bf91f3?style=for-the-badge&logoColor=white)
+
+![Leader](https://img.shields.io/badge/👑%20School%20Pupil%20Leader-2020--2021-FF6F00?style=for-the-badge&logoColor=white)
+![Rep](https://img.shields.io/badge/🎙%20Student%20Representative-2022--2023-E91E63?style=for-the-badge&logoColor=white)
+![Rotaract](https://img.shields.io/badge/🌀%20Rotaract%20Director-30%2B%20Events-0288D1?style=for-the-badge&logoColor=white)
+![NDLI](https://img.shields.io/badge/📚%20NDLI%20Director-15%2B%20Workshops-4CAF50?style=for-the-badge&logoColor=white)
 
 </div>
 
