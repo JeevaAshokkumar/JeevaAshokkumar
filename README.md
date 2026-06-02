@@ -1,4 +1,13 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jeeva%20A&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Biotechnologist%20%7C%20LIMS%20Developer%20%7C%20Bioinformatics%20Enthusiast&descAlignY=62&descSize=16" width="100%"/>
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="100%" alt="DNA Animation Banner"/>
+</div>
+
+<div align="center">
+
+# 🧬 JEEVA A 🧬
+### `Biotechnologist · LIMS Developer · Bioinformatics Enthusiast`
+
+</div>
 
 <div align="center">
 
@@ -21,7 +30,7 @@
 class JeevaAshokkumar:
 
     name        = "Jeeva A"
-    location    = "Chennai, Tamil Nadu, India"
+    location    = "Coimbatore, Tamil Nadu, India"
     degree      = "B.Tech Industrial Biotechnology — GCT Coimbatore (2021–25)"
     current_role = "Associate Analyst @ Zifo Technologies Pvt. Ltd."
 
@@ -155,7 +164,7 @@ class JeevaAshokkumar:
 ## 💼 Work Experience
 
 <details>
-<summary><b>🧪 Associate Analyst — Zifo Technologies Pvt. Ltd. | 2025 – Present | Chennai, India</b></summary>
+<summary><b>🧪 Associate Analyst — Zifo Technologies Pvt. Ltd. | 2025 – Present | Coimbatore, India</b></summary>
 
 > ![STARLIMS](https://img.shields.io/badge/STARLIMS-005EB8?style=flat-square&logo=labware&logoColor=white)
 > ![Sample Manager](https://img.shields.io/badge/Sample%20Manager-00897B?style=flat-square&logo=flask&logoColor=white)
@@ -313,4 +322,6 @@ class JeevaAshokkumar:
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="100%" alt="DNA Animation Footer"/>
+</div>
