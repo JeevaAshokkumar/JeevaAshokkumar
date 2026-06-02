@@ -30,7 +30,7 @@
 class JeevaAshokkumar:
 
     name        = "Jeeva A"
-    location    = "Coimbatore, Tamil Nadu, India"
+    location    = "Chennai, Tamil Nadu, India"
     degree      = "B.Tech Industrial Biotechnology — GCT Coimbatore (2021–25)"
     current_role = "Associate Analyst @ Zifo Technologies Pvt. Ltd."
 
@@ -164,7 +164,7 @@ class JeevaAshokkumar:
 ## 💼 Work Experience
 
 <details>
-<summary><b>🧪 Associate Analyst — Zifo Technologies Pvt. Ltd. | 2025 – Present | Coimbatore, India</b></summary>
+<summary><b>🧪 Associate Analyst — Zifo Technologies Pvt. Ltd. | 2025 – Present | Chennai, India</b></summary>
 
 > ![STARLIMS](https://img.shields.io/badge/STARLIMS-005EB8?style=flat-square&logo=labware&logoColor=white)
 > ![Sample Manager](https://img.shields.io/badge/Sample%20Manager-00897B?style=flat-square&logo=flask&logoColor=white)
